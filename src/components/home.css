@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.product_categories{
+    /* border: 1px solid red; */
+    
+    /* height: max-content; */
+    /* width: max-content; */
+    display: flex;
+    /* height: 100vh; */
+    /* gap: 20px; */
+    /* border: 2px solid blue; */
+    
+}
+.categories_wrapper{
+    /* border: 2px solid blue; */
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    height: max-content;
+    width: 300px;
+    margin-top: 40px;
+    margin-left: 90px;
+    gap: 30px;
+    padding: 30px;
+    /* border: 2px solid brown; */
+    /* border-right: 1px solid gray; */
+    
+
+}
+.product_list{
+    /* position: fixed; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.product{
+    
+    color: black;
+    text-decoration: none;
+    list-style: none;
+    cursor: pointer;
+}
+
+.product_line{
+    /* border: 2px solid red; */
+    width: 1px;
+    background-color: gray;
+    
+    /* width: 100%; */
+    /* height: 55vh;/ */
+}
+
+.display_products{
+    padding: 6px;
+    /* border: 1px solid green; */
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    /* height: 100%; */
+}
+
+.product_card{
+    border: 1px solid rgba(128, 128, 128, 0.651);
+    width: 400px;
+    height: 400px;
+    /* margin-top: 100px; */
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 10px;
+    /* align-items: center; */
+}
+.product_image{
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.product_img{
+    width: 250px;
+}
+.product_dis{
+    font-weight: bold;
+}
+.search_card_wrapper{
+    border: 2px solid green;
+}
+.search_card{
+    width: 90%;
+    margin: auto;
+    padding: 10px 80px ;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    /* border: 2px solid red; */
+}
+
+.sorting{
+    display: flex;
+    gap: 10px;
+    /* justify-content: center; */
+    align-items: center;
+    border: none;
+    border-bottom: 1px solid gray;
+    height: 30px;
+    width: 100%;
+    padding: 10px;
+    /* position: fixed; */
+}
+.right_margin{
+    margin-right: 20px;
+}
+.product-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    height: 90vh;
+    /* width: 100vw; */
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    /* border: 2px solid red; */
+}
+option{
+    padding: 0 5px;
+}
+

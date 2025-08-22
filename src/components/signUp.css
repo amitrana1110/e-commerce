@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+.signUp_img {
+  width: 900px;
+  height: 800px;
+}
+.container {
+  height: max-content;
+
+  margin: 0 auto;
+}
+.signUp_wrapper {
+  height: 100%;
+
+  display: flex;
+  gap: 20px;
+  margin-top: 60px;
+}
+.signUp_heading {
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+}
+.signUp_subHeading,.login_info {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.right {
+  height: max-content;
+  margin: 80px auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.signUp {
+  width: 450px;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-bottom: 1px solid gray;
+}
+.createBtn {
+  padding: 15px;
+  font-size: 16px;
+  background-color: #db4444;
+  color: white;
+  border-radius: 5px;
+  border: none;
+}
+.login_account {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.login_acc {
+  color: blue;
+  text-decoration: none;
+}
+footer {
+  margin-top: 120px;
+  padding: 80px 100px;
+  background-color: rgba(0, 0, 0, 0.846);
+}
+.footer_wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+.list1 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  color: white;
+}

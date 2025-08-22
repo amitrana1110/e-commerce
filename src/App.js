@@ -1,24 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import React, {useState} from 'react';
+import Header from './components/Header';
+// import Signup from './components/Signup';
+import {Outlet} from 'react-router-dom'
+import {store} from "./redux/store.js"
+import {Provider} from "react-redux"
+import { useSelector, useDispatch } from 'react-redux';
+
 
 function App() {
+  const [querry,setQuerry] = useState("")
+  const profile = useSelector((state) => state.profile.value)
+  
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <>
+
+    <Header/>
+    < nav>{profile}{console.log(querry)} </nav>
+    <div>
+      <Outlet />
     </div>
+    
+    </>
   );
 }
 
